@@ -455,6 +455,13 @@
           "supports_tools": true,
           "supports_images": true,
           "supports_thinking": true
+        },
+        {
+          "name": "zai-glm-5-4",
+          "display_name": "Z.ai GLM 5.4",
+          "max_tokens": 1048576,
+          "supports_tools": true,
+          "supports_images": true
         }
       ]
     },
