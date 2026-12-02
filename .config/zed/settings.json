@@ -411,11 +411,11 @@
     "default_model": {
       "enable_thinking": false,
       "provider": "mistral",
-      "model": "codestral-latest"
+      "model": "zai-glm-5-3-flash"
     },
     "inline_assistant_model": {
-      "provider": "mistral",
-      "model": "codestral-latest"
+      "provider": "zed.dev",
+      "model": "gpt-6-luna"
     },
     "sandbox_permissions": {
       "allow_unsandboxed": true
