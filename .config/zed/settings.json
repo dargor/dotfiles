@@ -417,6 +417,10 @@
       "provider": "zed.dev",
       "model": "gpt-6-luna"
     },
+    "commit_message_model": {
+      "provider": "zed.dev",
+      "model": "gpt-6-luna"
+    },
     "sandbox_permissions": {
       "allow_unsandboxed": true
     },
