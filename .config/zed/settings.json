@@ -439,15 +439,8 @@
     "mistral": {
       "available_models": [
         {
-          "name": "mistral-large-4",
+          "name": "mistral-large-4-0",
           "display_name": "Mistral Large 4",
-          "max_tokens": 1048576,
-          "supports_tools": true,
-          "supports_images": true
-        },
-        {
-          "name": "zai-glm-5-3-flash",
-          "display_name": "Z.ai GLM 5.3 Flash",
           "max_tokens": 1048576,
           "supports_tools": true,
           "supports_images": true
@@ -459,6 +452,20 @@
           "supports_tools": true,
           "supports_images": true,
           "supports_thinking": true
+        },
+        {
+          "name": "zai-glm-5-3-flash",
+          "display_name": "Z.ai GLM 5.3 Flash",
+          "max_tokens": 1048576,
+          "supports_tools": true,
+          "supports_images": true
+        },
+        {
+          "name": "zai-glm-5-3",
+          "display_name": "Z.ai GLM 5.3",
+          "max_tokens": 1048576,
+          "supports_tools": true,
+          "supports_images": true
         },
         {
           "name": "zai-glm-5-4",
