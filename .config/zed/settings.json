@@ -411,7 +411,7 @@
     "default_model": {
       "enable_thinking": false,
       "provider": "mistral",
-      "model": "zai-glm-5-3-flash"
+      "model": "mistral-5-0-flash"
     },
     "inline_assistant_model": {
       "provider": "zed.dev",
@@ -441,6 +441,20 @@
         {
           "name": "mistral-large-4-0",
           "display_name": "Mistral Large 4",
+          "max_tokens": 1048576,
+          "supports_tools": true,
+          "supports_images": true
+        },
+        {
+          "name": "mistral-5-0-nano",
+          "display_name": "Mistral 5 Nano",
+          "max_tokens": 1048576,
+          "supports_tools": true,
+          "supports_images": true
+        },
+        {
+          "name": "mistral-5-0-flash",
+          "display_name": "Mistral 5 Flash",
           "max_tokens": 1048576,
           "supports_tools": true,
           "supports_images": true
